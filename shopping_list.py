@@ -136,7 +136,7 @@ st.markdown("""
 
 client = OpenAI(
     base_url="https://openrouter.ai/api/v1",
-    api_key=st.secrets["הכנס את המפתח שלך כאן"],
+    api_key=st.secrets["api_key"],
 )
 
 IMAGES_FILE = "product_images.json"
